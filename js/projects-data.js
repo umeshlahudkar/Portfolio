@@ -17,7 +17,7 @@
     video     optional YouTube video id; when set, the player is the main visual (instead of hero)
     soon      optional text for a disabled, dashed label (use only while a game is unpublished)
 
-  Button labels: "Google Play" (store), "Source code" (GitHub).
+  Button labels: "Google Play" and "App Store" (stores), "Source code" (GitHub).
   The first link is the solid button only when it is a store link or a playable build; everything else uses line: true.
 
   REVIEW: the "worked" lists for Connect Path and Checkers King combine your resume
@@ -41,7 +41,7 @@ window.PROJECTS = [
     role: "Game Programmer",
     company: "Dot9 Games",
     period: "Jul 2024 – Present",
-    status: "Live on Google Play",
+    status: "Live on Google Play and App Store",
     stack: ["Unity 3D", "Photon", "Photon Chat", "PlayFab", "Asset Bundles", "Play Asset Delivery"],
     overview: [
       "FAU-G: Domination is a fast-paced online multiplayer shooter for mobile, with 4v4 team deathmatch, a roster of characters and regular content updates.",
@@ -65,7 +65,8 @@ window.PROJECTS = [
       }
     ],
     links: [
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.dotnine.faug" }
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.dotnine.faug" },
+      { label: "App Store", url: "https://apps.apple.com/in/app/fau-g-domination-mp-season-4/id6741766030" }
     ]
   },
 
@@ -108,6 +109,47 @@ window.PROJECTS = [
     ],
     links: [
       { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation" }
+    ]
+  },
+
+  {
+    slug: "bajrangbali-run",
+    group: "professional",
+    kind: "Dot9 Games",
+    title: "Hanuman Ansh: Bajrangbali Run",
+    tagline: "Endless runner with divine power-ups, daily rewards and a leaderboard.",
+    icon: "assets/games/bajrangbali-run/icon.webp",
+    cover: [
+      "assets/games/bajrangbali-run/shot-1.webp",
+      "assets/games/bajrangbali-run/shot-2.webp",
+      "assets/games/bajrangbali-run/shot-3.webp"
+    ],
+    hero: null,
+    gallery: [1, 2, 3, 4, 5, 6].map(function (n) { return "assets/games/bajrangbali-run/shot-" + n + ".webp"; }),
+    shotRatio: "608 / 1080",
+    role: "Game Programmer",
+    company: "Dot9 Games",
+    status: "Live on Google Play and App Store",
+    stack: ["Unity", "Firebase Analytics", "Firebase Cloud Messaging", "Google Play Games", "Apple Game Center"],
+    overview: [
+      "Hanuman Ansh: Bajrangbali Run is an endless runner inspired by the life of Neem Karoli Baba and the film Hanuman Ansh. You run through jungle and desert worlds, swipe to switch lanes, jump and slide past obstacles, and collect Ram beads. Along the way you serve devotees in the Seva Lane, use four Siddhi power-ups and the Kavach shield, unlock outfits, complete missions and climb a leaderboard.",
+      "I built it at Dot9 Games, where I worked on obstacle spawning, the power-ups, the login system, analytics and push notifications, the effects for collecting coins and power-ups, and making and uploading the builds."
+    ],
+    worked: [
+      "Built obstacle spawning, which places obstacles along the lanes as the player runs.",
+      "Built the power-ups that change how a run plays, such as the Siddhi power-ups.",
+      {
+        title: "Login system for Android and iOS",
+        text: "Players can sign in with Google Play Games or Apple Game Center, or with a Google or Apple account, which covers both platforms."
+      },
+      "Integrated Firebase Analytics to track how players use the game.",
+      "Set up push notifications with Firebase Cloud Messaging (FCM).",
+      "Built the UI effects for collecting coins and power-ups.",
+      "Handled making the builds and uploading them to the App Store and Google Play."
+    ],
+    links: [
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.dotnine.runoffaith" },
+      { label: "App Store", url: "https://apps.apple.com/in/app/hanuman-ansh-bajrangbali-run/id6821934595" }
     ]
   },
 

@@ -42,13 +42,13 @@ window.PROJECTS = [
     company: "Dot9 Games",
     period: "Jul 2024 – Present",
     status: "Live on Google Play and App Store",
-    stack: ["Unity 3D", "Photon", "Photon Chat", "PlayFab", "Asset Bundles", "Play Asset Delivery"],
+    stack: ["Unity 3D", "Photon", "Photon Chat", "PlayFab", "Asset Bundles", "Play Asset Delivery", "Unity Profiler"],
     overview: [
       "FAU-G: Domination is a fast-paced online multiplayer shooter for mobile, with 4v4 team deathmatch, a roster of characters and regular content updates.",
-      "I joined the team in July 2024 and work on gameplay systems, social features, live-ops and content delivery."
+      "I joined the team in July 2024 and work on gameplay systems, social features, live-ops, content delivery and performance optimization."
     ],
     worked: [
-      "Built gameplay features: Third-Person Mode, Spectator Mode, power-ups such as the Proximity Mine, and gun and ammo pickup and drop.",
+      "Built gameplay features: Third-Person Mode, Spectator Mode, power-ups including the Proximity Mine, and an item pickup and drop system for guns and ammo.",
       "Built the in-match interface: the minimap and customizable controls.",
       {
         title: "Social features with Photon Chat and PlayFab",
@@ -59,6 +59,18 @@ window.PROJECTS = [
         text: "Daily Login Rewards, Spin Wheel and Missions. Reward and mission data and each player's progress live in PlayFab, and the screens read and update it instead of using hard-coded values, so players keep their progress and the team can adjust the features."
       },
       "Own the Player Inventory and Loadout system and the character animations.",
+      {
+        title: "Rendering optimization: fewer draw calls",
+        text: "Cut the number of draw calls, the instructions the CPU sends to the GPU each frame, with three changes. Objects that never move are marked static so they can be batched together. GPU instancing draws repeated objects in a single call. Sprites are packed into sprite atlases so many images share one texture. Fewer draw calls means less CPU work per frame and a steadier frame rate on mobile devices."
+      },
+      {
+        title: "Memory optimization: 28% less memory",
+        text: "Reduced memory use by 28% by moving content into an Asset Bundle flow so assets are loaded on demand instead of all at once and unloaded when they are no longer needed, compressing assets, and removing direct references from the scene. A direct reference makes Unity load that asset together with the scene, so removing them stops unused assets from sitting in memory. The result is a smaller memory footprint during a match."
+      },
+      {
+        title: "CPU optimization: profiling, pooling, caching and fewer allocations",
+        text: "Used the Unity Profiler to find what caused frame spikes, then fixed those causes instead of guessing. I added object pooling, so objects that are created often are reused instead of being created and destroyed during a match. I cached references instead of looking them up again and again, and reduced memory allocations so the garbage collector runs less often, which reduces hitches. I also moved a lot of logic out of Update that did not need to be checked every frame, so that work now runs only when it is needed. Together this cut the CPU work done each frame, reduced spikes and improved FPS."
+      },
       {
         title: "Asset Bundle and Play Asset Delivery workflow",
         text: "I own how content is packed into Asset Bundles and delivered through Play Asset Delivery, so content can arrive in parts. That keeps the first install lighter and regular content updates practical."
@@ -89,23 +101,29 @@ window.PROJECTS = [
     company: "Dot9 Games",
     period: "Jul 2024 – Present",
     status: "Live on Google Play and App Store",
-    stack: ["Unity", "Photon Chat", "In-App Purchases", "Ads", "Localization"],
+    stack: ["Unity", "Photon Chat", "In-App Purchases", "AdMob", "I2 Localization", "DOTween"],
     overview: [
       "Chapter26 is one app with many games, including Baloot, Carrom and Ludo, plus a leaderboard, daily rewards, a store and passes.",
-      "I built several of the app's systems and two of its mini-games."
+      "I developed several of its mini-games and worked on localization, sign-in, rewards, the shop, ads, UI animation and sound effects."
     ],
     worked: [
       {
-        title: "Multi-language localization system",
-        text: "Text is looked up by key for the player's chosen language instead of being typed into each screen, so adding or fixing a language means changing data, not every screen."
-      },
-      "Integrated Photon Chat for real-time chat between users.",
-      "Developed the Spin Wheel, Daily Login Rewards and Leaderboard features.",
-      {
-        title: "Soccer and Brick Breaker mini-games",
+        title: "Mini-games: Soccer, Jackaroo and Brick Breaker",
         text: "Built each as a self-contained game that plugs into the app's shared systems, such as rewards, in-app purchases and ads."
       },
-      "Integrated In-App Purchases and ads."
+      "Implemented In-App Purchases for the shop items and game cosmetics, and AdMob ads.",
+      {
+        title: "Google and Apple sign-in",
+        text: "Built the authentication system that lets players sign in with their Google or Apple account."
+      },
+      "Built the daily login system, Spin Wheel and Leaderboard.",
+      "Integrated Photon Chat for real-time chat between users.",
+      {
+        title: "Localization (English, Arabic) with I2 Localization",
+        text: "Text is looked up by key for the player's chosen language instead of being typed into each screen, so adding or fixing a language means changing data, not every screen."
+      },
+      "Built UI animation with the DOTween plugin.",
+      "Worked on sound effects."
     ],
     links: [
       { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation" },
@@ -118,7 +136,7 @@ window.PROJECTS = [
     group: "professional",
     kind: "Dot9 Games",
     title: "Hanuman Ansh: Bajrangbali Run",
-    tagline: "Endless runner with divine power-ups, daily rewards and a leaderboard.",
+    tagline: "Endless runner with divine boosters, daily rewards and a leaderboard.",
     icon: "assets/games/bajrangbali-run/icon.webp",
     cover: [
       "assets/games/bajrangbali-run/shot-1.webp",
@@ -131,22 +149,23 @@ window.PROJECTS = [
     role: "Game Programmer",
     company: "Dot9 Games",
     status: "Live on Google Play and App Store",
-    stack: ["Unity", "Firebase Analytics", "Firebase Cloud Messaging", "Google Play Games", "Apple Game Center"],
+    stack: ["Unity", "Firebase Analytics", "Firebase Cloud Messaging", "Google Play Games", "Apple Game Center", "In-App Purchases", "AdMob", "I2 Localization", "DOTween"],
     overview: [
-      "Hanuman Ansh: Bajrangbali Run is an endless runner inspired by the life of Neem Karoli Baba and the film Hanuman Ansh. You run through jungle and desert worlds, swipe to switch lanes, jump and slide past obstacles, and collect Ram beads. Along the way you serve devotees in the Seva Lane, use four Siddhi power-ups and the Kavach shield, unlock outfits, complete missions and climb a leaderboard.",
-      "I built it at Dot9 Games, where I worked on obstacle spawning, the power-ups, the login system, analytics and push notifications, the effects for collecting coins and power-ups, and making and uploading the builds."
+      "Hanuman Ansh: Bajrangbali Run is an endless runner inspired by the life of Neem Karoli Baba and the film Hanuman Ansh. You run through jungle and desert worlds, swipe to switch lanes, jump and slide past obstacles, and collect Ram beads. Along the way you serve devotees in the Seva Lane, use boosters such as Flight, Growth, Magnet and Shield, unlock outfits, complete missions and climb a leaderboard.",
+      "I built it at Dot9 Games, where I worked on obstacle spawning, the boosters, the client-side authentication system, analytics and push notifications, in-app purchases and ads, localization, the daily login system, sound effects, and the effects for collecting coins and boosters."
     ],
     worked: [
       "Built obstacle spawning, which places obstacles along the lanes as the player runs.",
-      "Built the power-ups that change how a run plays, such as the Siddhi power-ups.",
+      "Built multiple boosters that change how a run plays: Flight, Growth, Magnet and Shield.",
+      "Built the UI effects for collecting coins and boosters, using DOTween for some of the effects.",
       {
-        title: "Login system for Android and iOS",
+        title: "Client-side authentication for Android and iOS",
         text: "Players can sign in with Google Play Games or Apple Game Center, or with a Google or Apple account, which covers both platforms."
       },
       "Integrated Firebase Analytics to track how players use the game.",
       "Set up push notifications with Firebase Cloud Messaging (FCM).",
-      "Built the UI effects for collecting coins and power-ups.",
-      "Handled making the builds and uploading them to the App Store and Google Play."
+      "Implemented In-App Purchases for the shop items, and AdMob interstitial and rewarded ads.",
+      "Worked on localization (English, Hindi) with I2 Localization, the daily login system and sound effects."
     ],
     links: [
       { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.dotnine.runoffaith" },
@@ -175,11 +194,11 @@ window.PROJECTS = [
     role: "Unity Game Developer",
     company: "Frolicode Games",
     period: "Sep 2022 – Jun 2024",
-    status: "Published on Google Play and App Store",
-    stack: ["Unity 2D", "Scriptable Objects", "In-App Purchases", "Sprite animation"],
+    status: null,
+    stack: ["Unity 2D", "Scriptable Objects", "In-App Purchases", "Ads", "Unity Analytics", "Sprite animation"],
     overview: [
       "Blockomania is a colourful block puzzle game with several modes: Classic, Level, Time, Bomb and Advance. In Level mode each stage sets a goal, such as collecting items on the board, using the blocks you are given.",
-      "I built it at Frolicode Games, where I worked on the level mode and level editor, the power-ups and special pieces, and the in-app purchases. The game was published on Google Play and the App Store."
+      "I built it at Frolicode Games, where I worked on the level mode and level editor, the power-ups and special pieces, the theme system, in-app purchases, ads and Unity Analytics."
     ],
     worked: [
       {
@@ -188,9 +207,10 @@ window.PROJECTS = [
       },
       {
         title: "Power-ups and special pieces",
-        text: "Conveyors, a jewel machine, blockers, bubbles and birds. Each has its own behaviour and sprite animation on top of the shared board logic, which adds variety to level goals."
+        text: "Conveyors, a jewel machine, blockers, bubbles, birds and a plane. Each has its own behaviour and sprite animation on top of the shared board logic, which adds variety to level goals."
       },
-      "Integrated In-App Purchases."
+      "Implemented the theme system.",
+      "Integrated In-App Purchases, ads and Unity Analytics."
     ],
     links: []
   },
@@ -215,25 +235,26 @@ window.PROJECTS = [
     company: "Frolicode Games",
     period: "Sep 2022 – Jun 2024",
     status: null,
-    stack: ["Unity 2D", "AdMob", "JSON save system"],
+    stack: ["Unity 2D", "Photon PUN2", "AdMob", "In-App Purchases", "JSON save system"],
     overview: [
       "Projectile: Archery is a two-player duel game. Each match is a turn-based fight across a different arena, where you aim and throw weapons, from bows and arrows to spears, axes and missile launchers, to take down your opponent. You can bet coins on the outcome.",
-      "I built it at Frolicode Games, where I worked on the aiming and shooting, the AI bot, saving and the ads."
+      "I built it at Frolicode Games, where I worked on the gameplay (aiming and shooting with animation, and the AI bot), the multiplayer with Photon PUN2, saving, ads, and in-app purchases for the shop."
     ],
     worked: [
       {
-        title: "Aiming and shooting",
-        text: "One aiming and shooting system is shared by the bows, spears, axes and missile launchers, and each weapon changes how it behaves. That keeps turns consistent and makes new weapons easy to add."
+        title: "Gameplay: aiming and shooting with animation",
+        text: "One aiming and shooting system, with animation, is shared by the bows, spears, axes and missile launchers, and each weapon changes how it behaves. That keeps turns consistent and makes new weapons easy to add."
       },
       {
         title: "AI bot opponent",
         text: "The bot works out its aim and shot each turn using the same aiming and shooting as the player, so a full match can be played solo."
       },
+      "Implemented the multiplayer version of the gameplay using Photon PUN2.",
       {
         title: "JSON save system",
         text: "Saves coins and progress to the device and loads them at start, so players keep their progress between sessions."
       },
-      "Added AdMob rewarded and interstitial ads."
+      "Integrated AdMob ads (rewarded and interstitial) and In-App Purchases for the shop."
     ],
     links: []
   },

@@ -9,8 +9,7 @@
     cover     1 image = single picture, 2+ images = side-by-side strip (card only)
     hero      optional wide image shown at the top of the project page
     worked    list for "What I worked on". Each item is a plain sentence, or { title, text } to explain
-              what was built, how, and why it matters (DRAFTED by Claude from the work lists and tech stack:
-              review every { title, text } item for accuracy before publishing)
+              what was built, how, and why it matters
     gallery   screenshots shown on the project page
     galleryTitle  optional heading for the gallery (default "Screenshots")
     shotRatio optional "width / height" of the gallery images, e.g. "405 / 720" (stops the row jumping while images load; only use when all shots share one shape)
@@ -19,10 +18,6 @@
 
   Button labels: "Google Play" and "App Store" (stores), "Source code" (GitHub).
   The first link is the solid button only when it is a store link or a playable build; everything else uses line: true.
-
-  REVIEW: the "worked" lists for Connect Path and Checkers King combine your resume
-  (Free Flow and Checkers) with features visible in the store screenshots.
-  Please check they match what you built.
 */
 window.PROJECTS = [
   {

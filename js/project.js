@@ -107,7 +107,7 @@ function renderProject(app, project, index) {
   // "Back" returns to the section this project belongs to
   var back = document.getElementById("backLink");
   if (back) {
-    back.href = "index.html#" + (project.group === "personal" ? "projects" : "professional");
+    back.href = "index.html#" + (project.group === "personal" ? "personal" : "professional");
     back.textContent = "← " + (project.group === "personal" ? "Personal projects" : "Professional projects");
   }
 

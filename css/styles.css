@@ -159,8 +159,22 @@ h1 { font-size: var(--fs-display); font-weight: 700; letter-spacing: -0.03em; }
 .facts dt { color: var(--muted); }
 .facts dd { font-weight: 500; }
 
+/* ---------- Introduction (first section) ---------- */
+.intro { padding: 72px 0 var(--sp-section); }
+.intro .kicker { margin-bottom: var(--sp-3); }
+.intro-tags { margin-top: var(--sp-6); }
+
+/* ---------- Sub-sections (Professional / Personal inside Projects, Education inside Experience) ---------- */
+.sub { margin-top: var(--sp-16); }
+.head + .sub { margin-top: 0; }
+.subhead { margin-bottom: var(--sp-6); max-width: 60ch; }
+.subhead h3 { font-size: var(--fs-xl); }
+.subhead p { color: var(--muted); margin-top: var(--sp-1); }
+
 /* ---------- Sections ---------- */
 .section { padding: var(--sp-section) 0; }
+.section .kicker { margin-bottom: var(--sp-2); }
+.section .about-text { margin-top: 0; }
 .section.alt { background: var(--bg-alt); border-block: 1px solid var(--rule); }
 .head { margin-bottom: var(--sp-10); max-width: 60ch; }
 h2 { font-size: var(--fs-2xl); font-weight: 700; letter-spacing: -0.02em; }

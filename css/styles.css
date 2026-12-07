@@ -280,6 +280,8 @@ h2 { font-size: var(--fs-2xl); font-weight: 700; letter-spacing: -0.02em; }
 .what li { position: relative; padding-left: var(--sp-5); color: var(--muted); font-size: var(--fs-base); }
 .what li::before { content: ""; position: absolute; left: 4px; top: 0.7em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 .what h3 + ul { margin-top: var(--sp-3); }
+.edu-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-6); }
+.edu-pair .jobsum { margin-top: var(--sp-2); }
 .jobsum { color: var(--muted); max-width: 62ch; margin-top: var(--sp-2); }
 .joblinks { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) 10px; }
 .joblinks span { font-size: var(--fs-xs); font-weight: 600; color: var(--muted); margin-right: 2px; }

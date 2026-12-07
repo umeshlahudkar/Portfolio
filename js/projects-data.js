@@ -88,7 +88,7 @@ window.PROJECTS = [
     role: "Game Programmer",
     company: "Dot9 Games",
     period: "Jul 2024 – Present",
-    status: "Live on Google Play",
+    status: "Live on Google Play and App Store",
     stack: ["Unity", "Photon Chat", "In-App Purchases", "Ads", "Localization"],
     overview: [
       "Chapter26 is one app with many games, including Baloot, Carrom and Ludo, plus a leaderboard, daily rewards, a store and passes.",
@@ -108,7 +108,8 @@ window.PROJECTS = [
       "Integrated In-App Purchases and ads."
     ],
     links: [
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation" }
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation" },
+      { label: "App Store", url: "https://apps.apple.com/ae/app/chapter26/id6779216920" }
     ]
   },
 

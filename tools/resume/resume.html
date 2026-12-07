@@ -9,31 +9,30 @@
   Portfolio link is a placeholder until the site is published.
 -->
 <style>
-  @page { size: A4; margin: 10mm 14mm; }
+  @page { size: A4; margin: 10mm 13mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Arial, Helvetica, sans-serif; font-size: 9.2pt; line-height: 1.3; color: #1a1a1a; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; line-height: 1.26; color: #111; }
   a { color: #1a3f9e; text-decoration: none; }
   header { text-align: center; }
-  h1 { font-size: 23pt; font-weight: 700; letter-spacing: 1.2px; line-height: 1.1; color: #111; }
-  .tagline { margin-top: 3px; font-size: 10.5pt; color: #444; }
-  .tagline .title { font-weight: 700; color: #1a3f9e; letter-spacing: 0.3px; }
+  h1 { font-size: 22pt; font-weight: 700; letter-spacing: 1px; line-height: 1.12; }
+  .tagline { margin-top: 1px; font-size: 10pt; color: #444; }
+  .tagline .title { font-weight: 700; color: #1a3f9e; }
   .tagline .where::before { content: " | "; color: #999; }
-  .contact { margin-top: 4px; color: #333; font-size: 8.8pt; white-space: nowrap; }
+  .contact { margin-top: 2px; color: #333; font-size: 8.8pt; white-space: nowrap; }
   .contact b { font-weight: 700; color: #111; }
-  .contact + .contact { margin-top: 1px; }
   .contact span + span::before { content: " | "; color: #999; }
-  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.6px; color: #111; border-bottom: 1px solid #b5b5b5; padding-bottom: 2px; margin: 10px 0 4px; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; border-bottom: 1px solid #999; padding-bottom: 1px; margin: 7px 0 3px; }
   .row { display: flex; justify-content: space-between; gap: 12px; }
   .row .when { white-space: nowrap; }
   .role { font-weight: 700; }
-  .job { font-size: 10pt; margin-top: 4px; }
+  .job { font-size: 10pt; }
   .job .role { color: #1a3f9e; }
   .job .when { font-weight: 700; }
-  .proj { margin-top: 5px; }
+  .proj { margin-top: 3px; }
   .proj-head { font-weight: 700; color: #111; }
   .proj-head .links { font-weight: 400; }
   ul { margin: 0 0 0 15px; }
-  li { margin-top: 1px; }
+  li { margin-top: 0; }
   .skill b { font-weight: 700; }
 </style>
 </head>
@@ -53,13 +52,13 @@
   </p>
 </header>
 
-<h2 style="margin-top:8px">Summary</h2>
+<h2>Summary</h2>
 <p>Unity Game Developer with 4+ years of experience building and shipping 2D and 3D mobile games on Android and iOS, including live multiplayer titles. Strong in C# gameplay programming, multiplayer with Photon, live-ops and backend services with PlayFab and Firebase, and performance optimization.</p>
 
 <h2>Skills</h2>
 <p class="skill"><b>Game Development:</b> Unity 2D/3D, C#, Gameplay Programming, Game Mechanics, UI Development, Animation Systems</p>
 <p class="skill"><b>Architecture &amp; Design:</b> Object-Oriented Programming (OOP), SOLID Principles, Design Patterns, ScriptableObjects</p>
-<p class="skill"><b>Backend &amp; Multiplayer:</b> Photon PUN2, Photon Chat, PlayFab, Firebase, Unity Analytics, Google &amp; Apple Sign-In</p>
+<p class="skill"><b>Backend &amp; Multiplayer:</b> Photon PUN2, Photon Chat, PlayFab, Firebase (Analytics, Crashlytics, Cloud Messaging), Unity Analytics, Google Play Games Services, Apple Game Center, Google &amp; Apple Sign-In</p>
 <p class="skill"><b>Performance Optimization:</b> Static Batching, GPU Instancing, Sprite Atlases, Memory Management, Object Pooling</p>
 <p class="skill"><b>Platforms:</b> Android, iOS</p>
 <p class="skill"><b>Tools:</b> Git, SourceTree, Visual Studio, Xcode, Unity Editor Tools</p>
@@ -72,11 +71,11 @@
   <div class="proj-head">FAU-G: Domination &ndash; Multiplayer FPS
     <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.dotnine.faug">Google Play</a> | <a href="https://apps.apple.com/in/app/fau-g-domination-mp-season-4/id6741766030">App Store</a></span></div>
   <ul>
-    <li>Built Third-Person Mode, Spectator Mode, the Proximity Mine power-up, item pickup and drop system, minimap and custom controls.</li>
+    <li>Built Third-Person Mode, Spectator Mode, the Proximity Mine power-up, an item pickup and drop system, the minimap and customizable controls.</li>
     <li>Cut draw calls with static batching, GPU instancing and sprite atlases, and reduced memory by 28% using Asset Bundles (on-demand loading and unloading) and asset compression.</li>
-    <li>Improved FPS and removed frame spikes by profiling (Unity Profiler), then applying object pooling, caching and fewer allocations.</li>
-    <li>Implemented social features (Add Friend, Block, Game Invites, Chat) with Photon Chat and PlayFab, and live-ops (Daily Login Rewards, Spin Wheel, Missions) backed by PlayFab data.</li>
-    <li>Owned Player Inventory and Loadout, character animations, and Asset Bundle and Play Asset Delivery workflow.</li>
+    <li>Improved FPS and removed frame spikes by profiling with the Unity Profiler, then applying object pooling, caching and reducing allocations.</li>
+    <li>Implemented social features (Add Friend, Block, Game Invites, Chat) with Photon Chat and PlayFab, and live-ops features (Daily Login Rewards, Spin Wheel, Missions) backed by PlayFab data.</li>
+    <li>Owned the Player Inventory and Loadout system, character animations, and the Asset Bundle and Play Asset Delivery workflow.</li>
   </ul>
 </div>
 
@@ -84,9 +83,9 @@
   <div class="proj-head">Hanuman Ansh: Bajrangbali Run &ndash; Endless runner
     <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.dotnine.runoffaith">Google Play</a> | <a href="https://apps.apple.com/in/app/hanuman-ansh-bajrangbali-run/id6821934595">App Store</a></span></div>
   <ul>
-    <li>Built obstacle spawning, boosters (Flight, Growth, Magnet, Shield) and coin and booster UI effects, some with DOTween.</li>
-    <li>Built Android and iOS client-side authentication (Google Play Games, Apple Game Center).</li>
-    <li>Implemented In-App Purchases for shop items, AdMob ads, Firebase Analytics and Cloud Messaging.</li>
+    <li>Built obstacle spawning, multiple boosters (Flight, Growth, Magnet, Shield), and UI effects for collecting coins and boosters, some with DOTween.</li>
+    <li>Built the client-side Android and iOS authentication system (Google Play Games, Apple Game Center); integrated Firebase Analytics and Cloud Messaging.</li>
+    <li>Implemented In-App Purchases for the shop items, and AdMob interstitial and rewarded ads.</li>
     <li>Implemented localization (English, Hindi) with I2 Localization, the daily login system and sound effects.</li>
   </ul>
 </div>
@@ -95,18 +94,20 @@
   <div class="proj-head">Chapter26 &ndash; Multi-game app (Baloot, Carrom, Ludo and more)
     <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation">Google Play</a> | <a href="https://apps.apple.com/ae/app/chapter26/id6779216920">App Store</a></span></div>
   <ul>
-    <li>Developed the Soccer, Jackaroo and Brick Breaker mini-games, integrated with shared rewards, purchases and ads.</li>
-    <li>Implemented In-App Purchases, AdMob ads, Google and Apple sign-in, daily login, Spin Wheel and Leaderboard.</li>
-    <li>Integrated Photon Chat; localization (English, Arabic) with I2 Localization, DOTween UI animation, sound effects.</li>
+    <li>Developed the Soccer, Jackaroo and Brick Breaker mini-games, integrated with the app's shared rewards, purchases and ads.</li>
+    <li>Implemented In-App Purchases for shop items and game cosmetics, and AdMob ads.</li>
+    <li>Implemented Google and Apple sign-in, the daily login system, Spin Wheel and Leaderboard, and integrated Photon Chat.</li>
+    <li>Implemented localization (English, Arabic) with I2 Localization, UI animation with DOTween, and sound effects.</li>
   </ul>
 </div>
 
-<div class="row job" style="margin-top:8px"><span class="role">Unity Game Developer, Frolicode Games, Pune</span><span class="when">Sep 2022 &ndash; Jun 2024</span></div>
+<div class="row job" style="margin-top:6px"><span class="role">Unity Game Developer, Frolicode Games, Pune</span><span class="when">Sep 2022 &ndash; Jun 2024</span></div>
 
 <div class="proj">
   <div class="proj-head">Blockomania &ndash; 2D Puzzle</div>
   <ul>
-    <li>Built Level mode, a custom level editor (Scriptable Objects), a theme system, and power-ups (conveyors, jewel machine, blockers, bubbles, birds, plane).</li>
+    <li>Built Level mode, a custom level editor (Scriptable Objects) and a theme system.</li>
+    <li>Implemented power-ups: conveyors, jewel machine, blockers, bubbles, birds and plane.</li>
     <li>Integrated In-App Purchases, ads and Unity Analytics.</li>
   </ul>
 </div>
@@ -114,8 +115,9 @@
 <div class="proj">
   <div class="proj-head">Projectile: Archery &ndash; 2D Turn-Based Multiplayer</div>
   <ul>
-    <li>Built player aiming and shooting with animation, the AI bot, and multiplayer with Photon PUN2.</li>
-    <li>Integrated AdMob ads and In-App Purchases for the shop; built a JSON save system.</li>
+    <li>Built player aiming and shooting with animation, and the AI bot.</li>
+    <li>Implemented the multiplayer gameplay with Photon PUN2.</li>
+    <li>Integrated AdMob ads and In-App Purchases for the shop.</li>
   </ul>
 </div>
 
@@ -125,15 +127,15 @@
   <div class="proj-head">Connect Path &ndash; Unity 2D puzzle
     <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.PlayEasy.ConnectPath">Google Play</a></span></div>
   <ul>
-    <li>Solo-built puzzle game, from design to release: Classic, Advanced and Daily Challenge modes, 5x5 to 9x9 grids.</li>
-    <li>Scriptable Object levels, object pooling; integrated AdMob, Firebase Analytics and Crashlytics.</li>
+    <li>Solo-built puzzle game, from design to release: Classic, Advanced and Daily Challenge modes, 5x5 to 9x9 grids, Scriptable Object levels and object pooling.</li>
+    <li>Integrated AdMob ads, Firebase Analytics and Crashlytics.</li>
   </ul>
 </div>
 
 <div class="proj">
   <div class="proj-head">Checkers King &ndash; Unity 2D</div>
   <ul>
-    <li>Solo-built: eight rule variants, four modes (online with Photon PUN2, vs bot, friends, pass and play), Crashlytics.</li>
+    <li>Solo-built checkers game with eight rule variants and four modes (online with Photon PUN2, vs bot, friends, pass and play); integrated Crashlytics.</li>
   </ul>
 </div>
 

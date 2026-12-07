@@ -83,6 +83,48 @@ window.PROJECTS = [
   },
 
   {
+    slug: "bajrangbali-run",
+    group: "professional",
+    kind: "Dot9 Games",
+    title: "Hanuman Ansh: Bajrangbali Run",
+    tagline: "Endless runner with divine boosters, daily rewards and a leaderboard.",
+    icon: "assets/games/bajrangbali-run/icon.webp",
+    cover: [
+      "assets/games/bajrangbali-run/shot-1.webp",
+      "assets/games/bajrangbali-run/shot-2.webp",
+      "assets/games/bajrangbali-run/shot-3.webp"
+    ],
+    hero: null,
+    gallery: [1, 2, 3, 4, 5, 6].map(function (n) { return "assets/games/bajrangbali-run/shot-" + n + ".webp"; }),
+    shotRatio: "608 / 1080",
+    role: "Game Programmer",
+    company: "Dot9 Games",
+    status: "Live on Google Play and App Store",
+    stack: ["Unity", "Firebase Analytics", "Firebase Cloud Messaging", "Google Play Games", "Apple Game Center", "In-App Purchases", "AdMob", "I2 Localization", "DOTween"],
+    overview: [
+      "Hanuman Ansh: Bajrangbali Run is an endless runner inspired by the life of Neem Karoli Baba and the film Hanuman Ansh. You run through jungle and desert worlds, swipe to switch lanes, jump and slide past obstacles, and collect Ram beads. Along the way you serve devotees in the Seva Lane, use boosters such as Flight, Growth, Magnet and Shield, unlock outfits, complete missions and climb a leaderboard.",
+      "I built it at Dot9 Games, where I worked on obstacle spawning, the boosters, the client-side authentication system, analytics and push notifications, in-app purchases and ads, localization, the daily login system, sound effects, and the effects for collecting coins and boosters."
+    ],
+    worked: [
+      "Built obstacle spawning, which places obstacles along the lanes as the player runs.",
+      "Built multiple boosters that change how a run plays: Flight, Growth, Magnet and Shield.",
+      "Built the UI effects for collecting coins and boosters, using DOTween for some of the effects.",
+      {
+        title: "Client-side authentication for Android and iOS",
+        text: "Players can sign in with Google Play Games or Apple Game Center, or with a Google or Apple account, which covers both platforms."
+      },
+      "Integrated Firebase Analytics to track how players use the game.",
+      "Set up push notifications with Firebase Cloud Messaging (FCM).",
+      "Implemented In-App Purchases for the shop items, and AdMob interstitial and rewarded ads.",
+      "Worked on localization (English, Hindi) with I2 Localization, the daily login system and sound effects."
+    ],
+    links: [
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.dotnine.runoffaith" },
+      { label: "App Store", url: "https://apps.apple.com/in/app/hanuman-ansh-bajrangbali-run/id6821934595" }
+    ]
+  },
+
+  {
     slug: "chapter26",
     group: "professional",
     kind: "Dot9 Games",
@@ -128,48 +170,6 @@ window.PROJECTS = [
     links: [
       { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation" },
       { label: "App Store", url: "https://apps.apple.com/ae/app/chapter26/id6779216920" }
-    ]
-  },
-
-  {
-    slug: "bajrangbali-run",
-    group: "professional",
-    kind: "Dot9 Games",
-    title: "Hanuman Ansh: Bajrangbali Run",
-    tagline: "Endless runner with divine boosters, daily rewards and a leaderboard.",
-    icon: "assets/games/bajrangbali-run/icon.webp",
-    cover: [
-      "assets/games/bajrangbali-run/shot-1.webp",
-      "assets/games/bajrangbali-run/shot-2.webp",
-      "assets/games/bajrangbali-run/shot-3.webp"
-    ],
-    hero: null,
-    gallery: [1, 2, 3, 4, 5, 6].map(function (n) { return "assets/games/bajrangbali-run/shot-" + n + ".webp"; }),
-    shotRatio: "608 / 1080",
-    role: "Game Programmer",
-    company: "Dot9 Games",
-    status: "Live on Google Play and App Store",
-    stack: ["Unity", "Firebase Analytics", "Firebase Cloud Messaging", "Google Play Games", "Apple Game Center", "In-App Purchases", "AdMob", "I2 Localization", "DOTween"],
-    overview: [
-      "Hanuman Ansh: Bajrangbali Run is an endless runner inspired by the life of Neem Karoli Baba and the film Hanuman Ansh. You run through jungle and desert worlds, swipe to switch lanes, jump and slide past obstacles, and collect Ram beads. Along the way you serve devotees in the Seva Lane, use boosters such as Flight, Growth, Magnet and Shield, unlock outfits, complete missions and climb a leaderboard.",
-      "I built it at Dot9 Games, where I worked on obstacle spawning, the boosters, the client-side authentication system, analytics and push notifications, in-app purchases and ads, localization, the daily login system, sound effects, and the effects for collecting coins and boosters."
-    ],
-    worked: [
-      "Built obstacle spawning, which places obstacles along the lanes as the player runs.",
-      "Built multiple boosters that change how a run plays: Flight, Growth, Magnet and Shield.",
-      "Built the UI effects for collecting coins and boosters, using DOTween for some of the effects.",
-      {
-        title: "Client-side authentication for Android and iOS",
-        text: "Players can sign in with Google Play Games or Apple Game Center, or with a Google or Apple account, which covers both platforms."
-      },
-      "Integrated Firebase Analytics to track how players use the game.",
-      "Set up push notifications with Firebase Cloud Messaging (FCM).",
-      "Implemented In-App Purchases for the shop items, and AdMob interstitial and rewarded ads.",
-      "Worked on localization (English, Hindi) with I2 Localization, the daily login system and sound effects."
-    ],
-    links: [
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.dotnine.runoffaith" },
-      { label: "App Store", url: "https://apps.apple.com/in/app/hanuman-ansh-bajrangbali-run/id6821934595" }
     ]
   },
 
@@ -277,11 +277,11 @@ window.PROJECTS = [
     role: "Designer and developer",
     company: "Personal project",
     status: "Live on Google Play",
-    stack: ["Unity 2D", "Scriptable Objects", "Object pooling"],
+    stack: ["Unity 2D", "Scriptable Objects", "Object pooling", "AdMob", "Firebase Analytics", "Crashlytics"],
     overview: [
       "Connect Path is a calm logic puzzle. You drag from a dot to the dot of the same colour to draw a path, connect every pair, and fill every cell on the board. Paths can't cross or overlap.",
-      "Boards start small and easy and grow into bigger, trickier grids, and a new daily challenge arrives every day.",
-      "The game began as a prototype called Free Flow, with its source code on GitHub."
+      "Boards start small and easy and grow into bigger, trickier grids. There are three modes: Classic, Advanced, which adds blocked cells, walls, one-way tiles, checkpoints and bridges, and a Daily Challenge with a new puzzle every day.",
+      "I built it on my own in my free time, handling everything from the design to the finished, released game."
     ],
     worked: [
       "Built the core puzzle: drag to draw a path between matching dots, with no crossing or overlapping, and a rule that every cell must be filled.",
@@ -289,18 +289,25 @@ window.PROJECTS = [
         title: "Levels as Scriptable Objects",
         text: "Each level is data rather than code, so new levels can be added without changing code. Object pooling for the path pieces keeps drawing smooth."
       },
-      "Built configurable grid sizes: 4x4 to 8x8 in the first version, and larger boards such as 9x9 in the released game.",
+      "Built configurable grid sizes from 5x5 to 9x9.",
       "Built level progression with a live cell-fill progress bar and previous and next level navigation.",
+      {
+        title: "Advanced mode",
+        text: "Added blocked cells, walls, one-way tiles, checkpoints and bridges, so the same drag-to-connect idea gets new rules and harder puzzles."
+      },
       "Added a hint system with a limited hint count per player.",
+      "Tracked each player's progress for every board size.",
       {
         title: "Daily challenge",
-        text: "Built with a monthly calendar and a fresh board each day, so there is a new puzzle every day and a clear history of past days."
+        text: "Built with a monthly calendar and a fresh board each day, so there is a new puzzle every day and a clear history of past days. A monthly ring fills up as the player solves the daily puzzles."
       },
-      "Designed the screens and published the game on Google Play."
+      "Added sound, music and vibration that players can switch on or off.",
+      "Integrated AdMob ads.",
+      "Integrated Firebase Analytics and Crashlytics.",
+      "Handled the whole project on my own: game design, screen design, development, and publishing on Google Play."
     ],
     links: [
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.PlayEasy.ConnectPath" },
-      { label: "Source code", url: "https://github.com/umeshlahudkar/FreeFlow", line: true }
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.PlayEasy.ConnectPath" }
     ]
   },
 
@@ -328,10 +335,11 @@ window.PROJECTS = [
     role: "Designer and developer",
     company: "Personal project",
     status: "Live on Google Play",
-    stack: ["Unity 2D", "Photon PUN2"],
+    stack: ["Unity 2D", "Photon PUN2", "Crashlytics"],
     overview: [
       "Checkers King is a checkers game with eight rule variants, including American (8x8 board, 12 pieces, short kings) and International (10x10 board, 20 pieces, flying kings).",
-      "You can play online against a random opponent, practise offline against a bot on three difficulty levels, play with friends using a room code, or pass and play on one device.",
+      "There are four modes: Play Online against a random opponent, Vs Bot for offline practice on three difficulty levels, Friends using a room code, and Pass & Play on one device.",
+      "I built it on my own in my free time, handling everything from the design to the finished, released game.",
       "It grew out of my earlier Checkers project, with its source code on GitHub."
     ],
     worked: [
@@ -346,7 +354,9 @@ window.PROJECTS = [
       },
       "Saved the player profile and coin data between sessions.",
       "Added hints, undo, restart and an in-game rules screen for each variant.",
-      "Designed the interface, from the home screen to match setup."
+      "Integrated Crashlytics for crash reporting.",
+      "Designed the interface, from the home screen to match setup.",
+      "Handled the whole project on my own: game design, interface design, development, and publishing on Google Play."
     ],
     links: [
       { label: "Source code", url: "https://github.com/umeshlahudkar/Checkers", line: true }

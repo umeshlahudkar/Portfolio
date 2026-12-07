@@ -14,18 +14,18 @@
   body { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; line-height: 1.26; color: #111; }
   a { color: #1a3f9e; text-decoration: none; }
   h1 { font-size: 19pt; letter-spacing: 0; line-height: 1.15; }
-  .title { font-size: 10.5pt; font-weight: 700; color: #1a3f9e; }
+  .title { font-size: 10pt; font-weight: 700; color: #1a3f9e; }
   .contact { margin-top: 2px; }
   .contact span + span::before { content: " | "; color: #777; }
-  h2 { font-size: 10pt; text-transform: uppercase; border-bottom: 1px solid #999; padding-bottom: 1px; margin: 7px 0 3px; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; border-bottom: 1px solid #999; padding-bottom: 1px; margin: 7px 0 3px; }
   .row { display: flex; justify-content: space-between; gap: 12px; }
   .row .when { white-space: nowrap; }
   .role { font-weight: 700; }
-  .job .role { font-size: 10.5pt; color: #1a3f9e; }
+  .job { font-size: 10pt; }
+  .job .role { color: #1a3f9e; }
   .job .when { font-weight: 700; }
-  .proj-head { color: #111; }
   .proj { margin-top: 3px; }
-  .proj-head { font-weight: 700; }
+  .proj-head { font-weight: 700; color: #111; }
   .proj-head .links { font-weight: 400; }
   ul { margin: 0 0 0 15px; }
   li { margin-top: 0; }
@@ -77,17 +77,6 @@
 </div>
 
 <div class="proj">
-  <div class="proj-head">Chapter26 &ndash; Multi-game app (Baloot, Carrom, Ludo and more)
-    <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation">Google Play</a> | <a href="https://apps.apple.com/ae/app/chapter26/id6779216920">App Store</a></span></div>
-  <ul>
-    <li>Developed the Soccer, Jackaroo and Brick Breaker mini-games, integrated with the app's shared rewards, purchases and ads.</li>
-    <li>Implemented In-App Purchases for shop items and game cosmetics, and AdMob ads.</li>
-    <li>Implemented Google and Apple sign-in, the daily login system, Spin Wheel and Leaderboard, and integrated Photon Chat.</li>
-    <li>Implemented localization (English, Arabic) with I2 Localization, UI animation with DOTween, and sound effects.</li>
-  </ul>
-</div>
-
-<div class="proj">
   <div class="proj-head">Hanuman Ansh: Bajrangbali Run &ndash; Endless runner
     <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.dotnine.runoffaith">Google Play</a> | <a href="https://apps.apple.com/in/app/hanuman-ansh-bajrangbali-run/id6821934595">App Store</a></span></div>
   <ul>
@@ -95,6 +84,17 @@
     <li>Built the client-side Android and iOS authentication system (Google Play Games, Apple Game Center); integrated Firebase Analytics and Cloud Messaging.</li>
     <li>Implemented In-App Purchases for the shop items, and AdMob interstitial and rewarded ads.</li>
     <li>Implemented localization (English, Hindi) with I2 Localization, the daily login system and sound effects.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="proj-head">Chapter26 &ndash; Multi-game app (Baloot, Carrom, Ludo and more)
+    <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.alsaqeefa.playnation">Google Play</a> | <a href="https://apps.apple.com/ae/app/chapter26/id6779216920">App Store</a></span></div>
+  <ul>
+    <li>Developed the Soccer, Jackaroo and Brick Breaker mini-games, integrated with the app's shared rewards, purchases and ads.</li>
+    <li>Implemented In-App Purchases for shop items and game cosmetics, and AdMob ads.</li>
+    <li>Implemented Google and Apple sign-in, the daily login system, Spin Wheel and Leaderboard, and integrated Photon Chat.</li>
+    <li>Implemented localization (English, Arabic) with I2 Localization, UI animation with DOTween, and sound effects.</li>
   </ul>
 </div>
 
@@ -124,14 +124,15 @@
   <div class="proj-head">Connect Path &ndash; Unity 2D puzzle
     <span class="links">| <a href="https://play.google.com/store/apps/details?id=com.PlayEasy.ConnectPath">Google Play</a></span></div>
   <ul>
-    <li>Connect-the-dots puzzle with Scriptable Object levels, object pooling, grids up to 9x9, hints and a daily challenge calendar.</li>
+    <li>Solo-built puzzle game, from design to release: Classic, Advanced and Daily Challenge modes, 5x5 to 9x9 grids, Scriptable Object levels and object pooling.</li>
+    <li>Integrated AdMob ads, Firebase Analytics and Crashlytics.</li>
   </ul>
 </div>
 
 <div class="proj">
-  <div class="proj-head">Checkers King &ndash; Unity 2D, Photon PUN2</div>
+  <div class="proj-head">Checkers King &ndash; Unity 2D</div>
   <ul>
-    <li>Checkers with eight rule variants driven by settings; online matchmaking and room codes with Photon PUN2, offline bot modes and a saved player profile.</li>
+    <li>Solo-built checkers game with eight rule variants and four modes (online with Photon PUN2, vs bot, friends, pass and play); integrated Crashlytics.</li>
   </ul>
 </div>
 
